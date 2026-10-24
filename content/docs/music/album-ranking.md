@@ -11,6 +11,7 @@ Order not yet finalized.
 1. Witness *VOLA*
 1. Origin of Love *Mika*
 
+1. Dark Waters *Allt*
 1. The Seed of Self-Destruction *Allt*
 1. Friend of a Phantom *VOLA*
 1. Make Them Suffer *Make Them Suffer*
@@ -22,6 +23,7 @@ Order not yet finalized.
 1. Venom *Enemy Inside*
 1. Mezzanine *Massive Attack*
 1. Opus *Nospun*
+1. The Plot in You *The Plot in You*
 1. Flow State *Tash Sultana*
 1. Wave Machine *Makari*
 1. III *Shiny Toy Guns*
@@ -31,8 +33,8 @@ Order not yet finalized.
 1. Galore *House of Protection*
 1. 2.0 *Big Data*
 1. The Inevitable End *Royksopp*
+1. Retrograde *Dearest*
 1. Audioslave *Audioslave*
-1. The Plot in You *The Plot in You*
 1. The Black *Imminence*
 1. The Way it Ends *Currents*
 1. The Death We Seek *Currents*
@@ -68,5 +70,4 @@ Order not yet finalized.
 1. Zeal & Ardor *Zeal & Ardor*
 1. Pressure *Wage War*
 1. Blueprints *Wage War*
-1. Retrograde *Dearest*
 1. Bloom *Anup Sastry*
