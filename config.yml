@@ -29,6 +29,7 @@ staticDir:
   - biomarker-correlator/release/
   - website-helpers/release/
   - snapcamcontrol/src/
+  - lifestream/release/
 
 params:
   # Google Analytics 4
